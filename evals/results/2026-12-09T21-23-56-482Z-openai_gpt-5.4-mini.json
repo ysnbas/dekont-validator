@@ -1,0 +1,108 @@
+{
+  "stats": {
+    "model": "openai:gpt-5.4-mini",
+    "date": "2026-12-09T21:23:56.482Z",
+    "receipts": 21,
+    "failed": 0,
+    "avgLatencyMs": 3104,
+    "totalCostUsd": 0.0319
+  },
+  "summary": [
+    {
+      "field": "isReceipt",
+      "accuracy": "100%",
+      "correct": 21,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "bank",
+      "accuracy": "62%",
+      "correct": 13,
+      "wrong": 8,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "transactionType",
+      "accuracy": "100%",
+      "correct": 21,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiptNo",
+      "accuracy": "67%",
+      "correct": 14,
+      "wrong": 1,
+      "missed": 0,
+      "hallucinated": 6
+    },
+    {
+      "field": "dateTime",
+      "accuracy": "81%",
+      "correct": 17,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "amount",
+      "accuracy": "90%",
+      "correct": 19,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "currency",
+      "accuracy": "81%",
+      "correct": 17,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderName",
+      "accuracy": "86%",
+      "correct": 18,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 1
+    },
+    {
+      "field": "senderIban",
+      "accuracy": "71%",
+      "correct": 15,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 6
+    },
+    {
+      "field": "receiverName",
+      "accuracy": "76%",
+      "correct": 16,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "receiverIban",
+      "accuracy": "67%",
+      "correct": 14,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 5
+    },
+    {
+      "field": "description",
+      "accuracy": "33%",
+      "correct": 7,
+      "wrong": 9,
+      "missed": 0,
+      "hallucinated": 5
+    }
+  ]
+}
