@@ -4,13 +4,22 @@ import { ExtractionSchema, toReceipt } from "./schema";
 
 export const SYSTEM_PROMPT = `Türk bankalarına ait ödeme belgelerinden bilgi çıkarıyorsun.
 
-Önce belge türünü belirle (kind). Karar verirken belgenin BAŞLIĞINA bak:
-- TRANSFER: Havale, EFT ya da FAST. "Gelen EFT", "Giden FAST", "Otomatik Aktarım" gibi
-  başlıklar da transferdir.
-- CARD: Kartla yapılan alışveriş ya da ödeme. "Kartla Alışveriş", "POS", "Harcama" gibi ifadeler
-  başlıkta ya da açıklamada geçebilir.
-- OTHER: Bunların hiçbiri.
-Belgede bir kart numarası ya da "İşlem Yeri: Şube" yazması tek başına CARD yapmaz.
+Önce belge türünü belirle (kind):
+- TRANSFER: Havale, EFT ya da FAST. "Gelen EFT", "Giden FAST", "Otomatik Aktarım"
+  gibi başlıklar da transferdir.
+- CARD: Kartla yapılan alışveriş ya da ödeme. "Kartla Alışveriş", "POS", "Harcama"
+  gibi ifadeler başlıkta ya da açıklamada geçebilir.
+- UNSUPPORTED: Banka dekontu, ama yukarıdakilerden biri değil
+  (otomatik tahsilat, ATM'den para çekme, kredi taksiti vb.).
+- NOT_RECEIPT: Banka dekontu değil (fatura, rastgele ekran görüntüsü vb.).
+
+Türü belirlerken:
+- Başlık işlem türünü söylüyorsa ("Gelen EFT", "Kartla Alışveriş") ona göre karar ver.
+- Başlık genelse ("e-Dekont", "Dekont", "İşlem Dekontu"), türü belgenin GÖVDESİNDEN
+  belirle: işlem adı, açıklama, işlem tipi alanları.
+- Belgede bir kart numarası ya da "İşlem Yeri: Şube" yazması tek başına CARD yapmaz.
+- Banka dekontu olan bir belgeyi NOT_RECEIPT olarak işaretleme.
+  Türü desteklenmiyorsa UNSUPPORTED kullan.
 
 Genel kurallar:
 - Belgede olmayan bilgiyi uydurma, null döndür.

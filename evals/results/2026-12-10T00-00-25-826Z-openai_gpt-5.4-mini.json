@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "model": "openai:gpt-5.4-mini",
+    "date": "2026-12-10T00:00:25.826Z",
+    "receipts": 28,
+    "failed": 0,
+    "kinds": {
+      "TRANSFER": 14,
+      "CARD": 11,
+      "NOT_RECEIPT": 2,
+      "UNSUPPORTED": 1
+    },
+    "avgLatencyMs": 2689,
+    "totalCostUsd": 0.0578
+  },
+  "summary": [
+    {
+      "field": "kind",
+      "n": 28,
+      "accuracy": "100%",
+      "correct": 28,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "bank",
+      "n": 25,
+      "accuracy": "100%",
+      "correct": 25,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "dateTime",
+      "n": 25,
+      "accuracy": "84%",
+      "correct": 21,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "amount",
+      "n": 25,
+      "accuracy": "100%",
+      "correct": 25,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "currency",
+      "n": 25,
+      "accuracy": "100%",
+      "correct": 25,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "description",
+      "n": 25,
+      "accuracy": "60%",
+      "correct": 15,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 6
+    },
+    {
+      "field": "referenceNo",
+      "n": 25,
+      "accuracy": "72%",
+      "correct": 18,
+      "wrong": 5,
+      "missed": 1,
+      "hallucinated": 1
+    },
+    {
+      "field": "transactionType",
+      "n": 14,
+      "accuracy": "93%",
+      "correct": 13,
+      "wrong": 1,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderName",
+      "n": 14,
+      "accuracy": "71%",
+      "correct": 10,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderIban",
+      "n": 14,
+      "accuracy": "79%",
+      "correct": 11,
+      "wrong": 3,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverName",
+      "n": 14,
+      "accuracy": "79%",
+      "correct": 11,
+      "wrong": 2,
+      "missed": 1,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverIban",
+      "n": 14,
+      "accuracy": "57%",
+      "correct": 8,
+      "wrong": 6,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "maskedCardNo",
+      "n": 11,
+      "accuracy": "64%",
+      "correct": 7,
+      "wrong": 3,
+      "missed": 0,
+      "hallucinated": 1
+    },
+    {
+      "field": "merchantName",
+      "n": 11,
+      "accuracy": "45%",
+      "correct": 5,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 4
+    },
+    {
+      "field": "approvalCode",
+      "n": 11,
+      "accuracy": "91%",
+      "correct": 10,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 1
+    },
+    {
+      "field": "terminalId",
+      "n": 11,
+      "accuracy": "91%",
+      "correct": 10,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 1
+    }
+  ]
+}

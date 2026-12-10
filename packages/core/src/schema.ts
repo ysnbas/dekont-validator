@@ -30,15 +30,19 @@ export const CardPayment = z.object({
   terminalId: z.string().nullable(),
 });
 
-export const OtherDocument = z.object({
-  kind: z.literal("OTHER"), // dekont değil
+export const NotReceipt = z.object({
+  kind: z.literal("NOT_RECEIPT"),   // dekont değil
 });
 
-// Etiket dosyaları bu şemaya göre
+export const UnsupportedReceipt = z.object({
+  kind: z.literal("UNSUPPORTED"),   // banka dekontu ama desteklenmeyen işlem türü
+});
+
 export const ReceiptSchema = z.discriminatedUnion("kind", [
   TransferReceipt,
   CardPayment,
-  OtherDocument,
+  NotReceipt,
+  UnsupportedReceipt,
 ]);
 
 export type Receipt = z.infer<typeof ReceiptSchema>;
@@ -47,7 +51,7 @@ export type Receipt = z.infer<typeof ReceiptSchema>;
 // Anthropic structured output en fazla 16 nullable/union alan kabul ediyor.
 // Şu an 15 tane var. Yeni alan eklerken bu limite dikkat et.
 export const ExtractionSchema = z.object({
-  kind: z.enum(["TRANSFER", "CARD", "OTHER"]),
+  kind: z.enum(["TRANSFER", "CARD", "NOT_RECEIPT", "UNSUPPORTED"]),
   ...common,
   transactionType: z.enum(["FAST", "EFT", "HAVALE"]).nullable(),
   senderName: z.string().nullable(),
@@ -96,5 +100,5 @@ export function toReceipt(x: Extraction): Receipt {
   };
   if (enriched.kind === "TRANSFER") return TransferReceipt.parse(enriched);
   if (enriched.kind === "CARD") return CardPayment.parse(enriched);
-  return { kind: "OTHER" };
+  return { kind: enriched.kind };
 }
