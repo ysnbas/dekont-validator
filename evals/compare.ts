@@ -1,14 +1,9 @@
-import { ibansEqual, type Receipt } from "@dekont/core";
+import { cardKey, ibansEqual, type Receipt } from "@dekont/core";
 
 export type Outcome = "correct" | "wrong" | "missed" | "hallucinated";
 
 // Boşluk ve büyük/küçük harf farkı önemsiz olan kimlik alanları
-const ID_FIELDS = new Set([
-  "referenceNo",
-  "approvalCode",
-  "terminalId",
-  "maskedCardNo",
-]);
+const ID_FIELDS = new Set(["referenceNo", "approvalCode", "terminalId"]);
 const IBAN_FIELDS = new Set(["senderIban", "receiverIban"]);
 const EXACT_FIELDS = new Set(["kind", "transactionType", "currency"]);
 
@@ -23,6 +18,8 @@ const loose = (v: unknown) =>
     .trim();
 
 function isEqual(field: string, a: unknown, b: unknown): boolean {
+  if (field === "maskedCardNo")
+    return cardKey(String(a)) === cardKey(String(b));
   if (field === "description") {
     const x = loose(a);
     const y = loose(b);

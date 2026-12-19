@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { normalizeBank } from "./bank";
+import { maskCardNo } from "./card";
 
 // Her iki belge türünde de olan alanlar
 const common = {
@@ -97,6 +98,7 @@ export function toReceipt(x: Extraction): Receipt {
     bank: normalizeBank(x.bank),
     dateTime: enrichDateTime(x.dateTime, x.referenceNo),
     amount: x.amount === null ? null : Math.abs(x.amount),
+    maskedCardNo: maskCardNo(x.maskedCardNo),
   };
   if (enriched.kind === "TRANSFER") return TransferReceipt.parse(enriched);
   if (enriched.kind === "CARD") return CardPayment.parse(enriched);

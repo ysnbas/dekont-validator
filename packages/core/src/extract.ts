@@ -49,8 +49,8 @@ Türü belirlerken:
 
 ## CARD alanları
 - maskedCardNo: Kart numarası, maskeli hâliyle.
-- merchantName: Sadece belgede işyeri adı açıkça yazıyorsa.
-  Banka adını, şube adını ya da açıklama metnini işyeri olarak yazma.
+- merchantName: Ödemenin yapıldığı işyerinin adı. Ayrı bir alanda ya da açıklama satırının
+  içinde geçebilir. Banka adını, şube adını ya da açıklamanın tamamını işyeri olarak yazma.
 - approvalCode: "Onay Kodu" ya da "Provizyon" yanındaki değer. Yoksa null.
 - terminalId: Terminal numarası. Yoksa null.`;
 

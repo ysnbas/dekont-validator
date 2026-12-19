@@ -1,0 +1,228 @@
+{
+  "stats": {
+    "model": "anthropic:claude-sonnet-5-5",
+    "date": "2026-12-19T18:00:11.301Z",
+    "receipts": 28,
+    "runs": 3,
+    "failed": 0,
+    "kinds": {
+      "TRANSFER": 14,
+      "CARD": 11,
+      "NOT_RECEIPT": 2,
+      "UNSUPPORTED": 1
+    },
+    "avgLatencyMs": 6883,
+    "costPerReceiptUsd": 0.01077,
+    "totalCostUsd": 0.9047
+  },
+  "summary": [
+    {
+      "field": "kind",
+      "n": 28,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "bank",
+      "n": 25,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "dateTime",
+      "n": 25,
+      "mean": "88%",
+      "min": "88%",
+      "max": "88%",
+      "unstable": 0,
+      "wrong": 9,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "amount",
+      "n": 25,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "currency",
+      "n": 25,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "description",
+      "n": 25,
+      "mean": "53%",
+      "min": "52%",
+      "max": "56%",
+      "unstable": 2,
+      "wrong": 2,
+      "missed": 33,
+      "hallucinated": 0
+    },
+    {
+      "field": "referenceNo",
+      "n": 25,
+      "mean": "92%",
+      "min": "92%",
+      "max": "92%",
+      "unstable": 0,
+      "wrong": 6,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "transactionType",
+      "n": 14,
+      "mean": "93%",
+      "min": "93%",
+      "max": "93%",
+      "unstable": 0,
+      "wrong": 3,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderName",
+      "n": 14,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderIban",
+      "n": 14,
+      "mean": "88%",
+      "min": "86%",
+      "max": "93%",
+      "unstable": 5,
+      "wrong": 0,
+      "missed": 5,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverName",
+      "n": 14,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverIban",
+      "n": 14,
+      "mean": "90%",
+      "min": "86%",
+      "max": "100%",
+      "unstable": 5,
+      "wrong": 4,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "maskedCardNo",
+      "n": 11,
+      "mean": "91%",
+      "min": "91%",
+      "max": "91%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "merchantName",
+      "n": 11,
+      "mean": "91%",
+      "min": "91%",
+      "max": "91%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "approvalCode",
+      "n": 11,
+      "mean": "91%",
+      "min": "91%",
+      "max": "91%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "terminalId",
+      "n": 11,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    }
+  ],
+  "unstableDocs": {
+    "001": [
+      "receiverIban"
+    ],
+    "005": [
+      "receiverIban",
+      "senderIban"
+    ],
+    "012": [
+      "receiverIban"
+    ],
+    "016": [
+      "receiverIban"
+    ],
+    "028": [
+      "receiverIban"
+    ],
+    "003": [
+      "description",
+      "senderIban"
+    ],
+    "011": [
+      "description",
+      "senderIban"
+    ],
+    "010": [
+      "senderIban"
+    ],
+    "021": [
+      "senderIban"
+    ]
+  }
+}

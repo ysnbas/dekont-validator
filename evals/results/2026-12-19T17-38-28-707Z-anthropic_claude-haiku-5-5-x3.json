@@ -1,0 +1,231 @@
+{
+  "stats": {
+    "model": "anthropic:claude-haiku-5-5",
+    "date": "2026-12-19T17:38:28.707Z",
+    "receipts": 28,
+    "runs": 3,
+    "failed": 0,
+    "kinds": {
+      "TRANSFER": 14,
+      "CARD": 11,
+      "NOT_RECEIPT": 2,
+      "UNSUPPORTED": 1
+    },
+    "avgLatencyMs": 9188,
+    "costPerReceiptUsd": 0.00092,
+    "totalCostUsd": 0.0772
+  },
+  "summary": [
+    {
+      "field": "kind",
+      "n": 28,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "bank",
+      "n": 25,
+      "mean": "97%",
+      "min": "96%",
+      "max": "100%",
+      "unstable": 1,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "dateTime",
+      "n": 25,
+      "mean": "89%",
+      "min": "88%",
+      "max": "92%",
+      "unstable": 1,
+      "wrong": 8,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "amount",
+      "n": 25,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "currency",
+      "n": 25,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "description",
+      "n": 25,
+      "mean": "45%",
+      "min": "44%",
+      "max": "48%",
+      "unstable": 1,
+      "wrong": 6,
+      "missed": 35,
+      "hallucinated": 0
+    },
+    {
+      "field": "referenceNo",
+      "n": 25,
+      "mean": "80%",
+      "min": "76%",
+      "max": "84%",
+      "unstable": 5,
+      "wrong": 6,
+      "missed": 9,
+      "hallucinated": 0
+    },
+    {
+      "field": "transactionType",
+      "n": 14,
+      "mean": "93%",
+      "min": "93%",
+      "max": "93%",
+      "unstable": 0,
+      "wrong": 3,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderName",
+      "n": 14,
+      "mean": "95%",
+      "min": "93%",
+      "max": "100%",
+      "unstable": 2,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "senderIban",
+      "n": 14,
+      "mean": "69%",
+      "min": "64%",
+      "max": "71%",
+      "unstable": 2,
+      "wrong": 1,
+      "missed": 12,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverName",
+      "n": 14,
+      "mean": "95%",
+      "min": "93%",
+      "max": "100%",
+      "unstable": 1,
+      "wrong": 2,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "receiverIban",
+      "n": 14,
+      "mean": "93%",
+      "min": "93%",
+      "max": "93%",
+      "unstable": 0,
+      "wrong": 3,
+      "missed": 0,
+      "hallucinated": 0
+    },
+    {
+      "field": "maskedCardNo",
+      "n": 11,
+      "mean": "91%",
+      "min": "91%",
+      "max": "91%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "merchantName",
+      "n": 11,
+      "mean": "82%",
+      "min": "82%",
+      "max": "82%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 3,
+      "hallucinated": 3
+    },
+    {
+      "field": "approvalCode",
+      "n": 11,
+      "mean": "91%",
+      "min": "91%",
+      "max": "91%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 3
+    },
+    {
+      "field": "terminalId",
+      "n": 11,
+      "mean": "100%",
+      "min": "100%",
+      "max": "100%",
+      "unstable": 0,
+      "wrong": 0,
+      "missed": 0,
+      "hallucinated": 0
+    }
+  ],
+  "unstableDocs": {
+    "003": [
+      "referenceNo"
+    ],
+    "004": [
+      "referenceNo",
+      "description"
+    ],
+    "011": [
+      "referenceNo"
+    ],
+    "015": [
+      "referenceNo"
+    ],
+    "027": [
+      "referenceNo"
+    ],
+    "005": [
+      "senderIban"
+    ],
+    "019": [
+      "senderIban",
+      "bank"
+    ],
+    "012": [
+      "dateTime",
+      "receiverName"
+    ],
+    "016": [
+      "senderName"
+    ],
+    "028": [
+      "senderName"
+    ]
+  }
+}
